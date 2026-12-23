@@ -1,0 +1,11 @@
+# Saved model files (users regenerate these by running the notebook)
+*.pkl
+
+# Jupyter & Python cache files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
